@@ -1,0 +1,183 @@
+========== Main Menu ==========
+1. Classify All Stations
+2. Add/Update Station
+3. Log Monitoring Reading
+4. Trend Analysis
+5. Export Report
+6. Load Report
+0. Exit
+Select the number: 1
+
+========== River Monitoring Stations ==========
+Station Name              State        WQI      Status
+----------------------------------------------------------------------
+Sungai Klang KL           Selangor     68.3     moderately polluted
+Sungai Muar               Johor        54.1     moderately polluted
+Sungai Perak              Perak        85.7     slightly polluted
+Sungai Melaka             Melaka       42.5     polluted
+
+=== Pollution Alerts ===
+[!] ALERT: Sungai Melaka in Melaka is polluted (WQI: 42.5)
+
+=== Reading History ===
+No readings have been logged yet.
+========== Main Menu ==========
+1. Classify All Stations
+2. Add/Update Station
+3. Log Monitoring Reading
+4. Trend Analysis
+5. Export Report
+6. Load Report
+0. Exit
+Select the number: 2
+Please enter the station name: Sungai Samatham
+Please enter the state: Sarawak
+Enter the WQI value: 92.5
+New station 'Sungai Samatham' added.
+
+========== River Monitoring Stations ==========
+Station Name              State        WQI      Status
+----------------------------------------------------------------------
+Sungai Klang KL           Selangor     68.3     moderately polluted
+Sungai Muar               Johor        54.1     moderately polluted
+Sungai Perak              Perak        85.7     slightly polluted
+Sungai Melaka             Melaka       42.5     polluted
+Sungai Samatham           Sarawak      92.5     slightly polluted
+
+=== Pollution Alerts ===
+[!] ALERT: Sungai Melaka in Melaka is polluted (WQI: 42.5)
+
+=== Reading History ===
+No readings have been logged yet.
+========== Main Menu ==========
+1. Classify All Stations
+2. Add/Update Station
+3. Log Monitoring Reading
+4. Trend Analysis
+5. Export Report
+6. Load Report
+0. Exit
+Select the number: 3
+Enter station name: Sungai Muar
+Enter WQI reading: 23.5
+Reading logged successfully for Sungai Muar at 2026-07-17 14:27:11
+========== Main Menu ==========
+1. Classify All Stations
+2. Add/Update Station
+3. Log Monitoring Reading
+4. Trend Analysis
+5. Export Report
+6. Load Report
+0. Exit
+Select the number: 3
+Enter station name: Sungai Muar
+Enter WQI reading: 95.3
+Reading logged successfully for Sungai Muar at 2026-07-17 14:27:24
+========== Main Menu ==========
+1. Classify All Stations
+2. Add/Update Station
+3. Log Monitoring Reading
+4. Trend Analysis
+5. Export Report
+6. Load Report
+0. Exit
+Select the number: 3
+Enter station name: Sungai Perak
+Enter WQI reading: 67.5
+Reading logged successfully for Sungai Perak at 2026-07-17 14:27:34
+========== Main Menu ==========
+1. Classify All Stations
+2. Add/Update Station
+3. Log Monitoring Reading
+4. Trend Analysis
+5. Export Report
+6. Load Report
+0. Exit
+Select the number: 3
+Enter station name: Sungai Perak
+Enter WQI reading: 82.5
+Reading logged successfully for Sungai Perak at 2026-07-17 14:27:43
+========== Main Menu ==========
+1. Classify All Stations
+2. Add/Update Station
+3. Log Monitoring Reading
+4. Trend Analysis
+5. Export Report
+6. Load Report
+0. Exit
+Select the number: 4
+
+=== State-wise Average WQI (Cleanest First) ===
+Johor: 95.30
+Sarawak: 92.50
+Perak: 82.50
+Selangor: 68.30
+Melaka: 42.50
+
+Greatest Improvement : Sungai Muar (+71.8)
+
+Greatest Decline/Least Improvement : Sungai Perak (15.0)
+
+=== Class Distribution ===
+Class I: 1 station(s)
+Class II: 2 station(s)
+Class III: 1 station(s)
+Class IV: 1 station(s)
+Class V: 0 station(s)
+========== Main Menu ==========
+1. Classify All Stations
+2. Add/Update Station
+3. Log Monitoring Reading
+4. Trend Analysis
+5. Export Report
+6. Load Report
+0. Exit
+Select the number: 5
+Report exported successfully to 'river_data.txt'
+========== Main Menu ==========
+1. Classify All Stations
+2. Add/Update Station
+3. Log Monitoring Reading
+4. Trend Analysis
+5. Export Report
+6. Load Report
+0. Exit
+Select the number: 6
+Data loaded successfully from file.
+========== Main Menu ==========
+1. Classify All Stations
+2. Add/Update Station
+3. Log Monitoring Reading
+4. Trend Analysis
+5. Export Report
+6. Load Report
+0. Exit
+Select the number: 1
+
+========== River Monitoring Stations ==========
+Station Name              State        WQI      Status
+----------------------------------------------------------------------
+Sungai Klang KL           Selangor     68.3     moderately polluted
+Sungai Muar               Johor        95.3     clean
+Sungai Perak              Perak        82.5     slightly polluted
+Sungai Melaka             Melaka       42.5     polluted
+Sungai Samatham           Sarawak      92.5     slightly polluted
+
+=== Pollution Alerts ===
+[!] ALERT: Sungai Melaka in Melaka is polluted (WQI: 42.5)
+
+=== Reading History ===
+2026-07-17 14:27:11 | Sungai Muar | WQI: 23.5
+2026-07-17 14:27:24 | Sungai Muar | WQI: 95.3
+2026-07-17 14:27:34 | Sungai Perak | WQI: 67.5
+2026-07-17 14:27:43 | Sungai Perak | WQI: 82.5
+========== Main Menu ==========
+1. Classify All Stations
+2. Add/Update Station
+3. Log Monitoring Reading
+4. Trend Analysis
+5. Export Report
+6. Load Report
+0. Exit
+Select the number: 0
+River Management System exit. Thank you
